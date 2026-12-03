@@ -5,14 +5,14 @@
 # Токен группы ВКонтакте
 # Получи здесь: https://vk.com/editapp?id=YOUR_APP_ID&section=options
 # Нужны права: сообщения, управление сообществом
-GROUP_TOKEN = "vk1.a.YOUR_TOKEN_HERE"
+GROUP_TOKEN = "vk1.a.lWKtxvII01jXNHrDOHg_O8s0892a5PaPHfEPD3hsoz1FYW2PIEqu2G1c3fmtmFbkh4iLP3YWHfLe5VaWOJ_h_M8_NRHqpDadlbUoixbwbY1IY1ddPqO5dam-4v2kPtcnMYxcRqvDgujcK0-G6YrJAOBoKg7AOpsHpAUjGZ_bcutoC26qfXKjRxikH8GkTqEdHwFoJTV285UsHHKixCLwwQ"
 
 # Твой ID ВКонтакте (Владелец бота)
 # Узнай на странице: https://vk.com/editapp?id=YOUR_APP_ID
-OWNER_ID = 123456789
+OWNER_ID = 734176092
 
 # ID группы ВКонтакте (числовой)
-GROUP_ID = 987654321
+GROUP_ID = 243481250
 
 # Префикс команд
 PREFIX = "/"
